@@ -1,4 +1,4 @@
-Welcome to the Projek-akhir-TEKWEB wiki!
+![](file:///C:/Users/hp/Downloads/dashbord.png)Welcome to the Projek-akhir-TEKWEB wiki!
 
 Minggu pertama :
 
